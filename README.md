@@ -1,6 +1,6 @@
 # Sarthak Tiwari
 
-14-year-old developer building desktop tools, full-stack web apps, AI agents, and automation scripts.
+14-year-old developer building desktop tools, full-stack web apps, browser extensions, AI agents, and automation scripts.
 
 Live sites: [doomsdaywatch.lol](https://doomsdaywatch.lol/) · [research-agent-taupe-eta.vercel.app](https://research-agent-taupe-eta.vercel.app)
 
@@ -8,6 +8,7 @@ Live sites: [doomsdaywatch.lol](https://doomsdaywatch.lol/) · [research-agent-t
 
 ## Projects
 
+- **[BraveOS](https://github.com/Sarthakfullstack/BraveOS)** — Independent, privacy-first monochrome Manifest V3 browser environment for Brave and Chromium with a customizable New Tab workspace, command palette, search router, smart tab/session manager, Pomodoro timer, and per-site CSS rules. ([v1.0.0](https://github.com/Sarthakfullstack/BraveOS/releases/tag/v1.0.0))
 - **[Doomsdaywatch](https://github.com/Sarthakfullstack/Doomsdaywatch)** — MCU and multiverse watch tracker, chronological guide, and ticket stub archive ahead of *Avengers: Doomsday*. ([Live](https://doomsdaywatch.lol/))
 - **[Research Agent](https://github.com/Sarthakfullstack/research-agent)** — Evidence-grounded research engine that queries OpenAlex and Crossref, classifies citations, and streams live reports over SSE. ([Live](https://research-agent-taupe-eta.vercel.app))
 - **[Viddown](https://github.com/Sarthakfullstack/Viddown-Open-Source-Video-Downloader)** — Windows desktop video and audio downloader built with `yt-dlp`, `CustomTkinter`, FFmpeg helpers, and a companion browser extension.
@@ -18,7 +19,7 @@ Live sites: [doomsdaywatch.lol](https://doomsdaywatch.lol/) · [research-agent-t
 
 ## Stack
 
-`Python` · `TypeScript` · `React` · `FastAPI` · `Node.js` · `JavaScript` · `Tailwind CSS` · `CustomTkinter` · `YOLOv8` · `SQLite` · `FFmpeg`
+`Python` · `TypeScript` · `React` · `WXT` · `Zustand` · `Zod` · `Vitest` · `FastAPI` · `Node.js` · `JavaScript` · `Tailwind CSS` · `CustomTkinter` · `YOLOv8` · `SQLite` · `FFmpeg`
 
 ---
 
@@ -27,3 +28,4 @@ Live sites: [doomsdaywatch.lol](https://doomsdaywatch.lol/) · [research-agent-t
 - Email: [easypeasy211211@gmail.com](mailto:easypeasy211211@gmail.com)
 - Discord: `Sarthakforsure`
 - Instagram: [@sarthakiguess_](https://instagram.com/sarthakiguess_)
+- Buy Me a Chai: [buymeachai.ezee.li/Sarthakbroke](https://buymeachai.ezee.li/Sarthakbroke)
