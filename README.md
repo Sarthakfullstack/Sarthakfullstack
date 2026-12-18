@@ -9,7 +9,7 @@ Live sites: [braveos.pages.dev](https://braveos.pages.dev/) · [doomsdaywatch.lo
 ## Projects
 
 - **[BraveOS](https://github.com/Sarthakfullstack/BraveOS)** — Independent, privacy-first monochrome Manifest V3 browser environment for Brave and Chromium with a customizable New Tab workspace, command palette, search router, smart tab/session manager, Pomodoro timer, and per-site CSS rules. ([Live](https://braveos.pages.dev/) · [v1.0.0](https://github.com/Sarthakfullstack/BraveOS/releases/tag/v1.0.0))
-- **[Doomsdaywatch](https://github.com/Sarthakfullstack/Doomsdaywatch)** — MCU and multiverse watch tracker, chronological guide, and ticket stub archive ahead of *Avengers: Doomsday*. ([Live](https://doomsdaywatch.lol/))
+- **[Doomsdaywatch](https://github.com/Sarthakfullstack/Doomsdaywatch)** — MCU and multiverse watch tracker, chronological guide, and ticket stub archive through *Avengers: Doomsday* and ahead of *Secret Wars*. ([Live](https://doomsdaywatch.lol/))
 - **[Research Agent](https://github.com/Sarthakfullstack/research-agent)** — Evidence-grounded research engine that queries OpenAlex and Crossref, classifies citations, and streams live reports over SSE. ([Live](https://research-agent-taupe-eta.vercel.app))
 - **[Viddown](https://github.com/Sarthakfullstack/Viddown-Open-Source-Video-Downloader)** — Windows desktop video and audio downloader built with `yt-dlp`, `CustomTkinter`, FFmpeg helpers, and a companion browser extension.
 - **[Marathon Alert](https://github.com/Sarthakfullstack/Marathon-Alert)** — Windows computer-vision utility using YOLOv8 to monitor screen regions and trigger desktop/phone alerts when breaks end.
@@ -23,7 +23,7 @@ Live sites: [braveos.pages.dev](https://braveos.pages.dev/) · [doomsdaywatch.lo
 
 ---
 
-## Contact
+## Contact & Support
 
 - Email: [easypeasy211211@gmail.com](mailto:easypeasy211211@gmail.com)
 - Discord: `Sarthakforsure`
