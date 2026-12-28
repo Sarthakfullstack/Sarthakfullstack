@@ -1,8 +1,17 @@
 # Sarthak Tiwari
 
-14-year-old developer building desktop tools, full-stack web apps, browser extensions, AI agents, and automation scripts.
+Independent developer & **Founder of [BloodRite Studio](https://bloodrite.pages.dev)** — building custom, zero-bloat websites for esports organizations, creators, video editors, and lean digital brands, alongside desktop tools, full-stack web apps, browser extensions, and AI agents.
 
-Live sites: [braveos.pages.dev](https://braveos.pages.dev/) · [doomsdaywatch.lol](https://doomsdaywatch.lol/) · [research-agent-taupe-eta.vercel.app](https://research-agent-taupe-eta.vercel.app)
+**BloodRite Studio:** [bloodrite.pages.dev](https://bloodrite.pages.dev) · [Founder](https://bloodrite.pages.dev/founder) · [Esports Demo](https://bloodrite.pages.dev/demos/esports-clan/) · [Video Editor Demo](https://bloodrite.pages.dev/demos/creator-portfolio/)  
+**Other live sites:** [braveos.pages.dev](https://braveos.pages.dev/) · [doomsdaywatch.lol](https://doomsdaywatch.lol/) · [research-agent-taupe-eta.vercel.app](https://research-agent-taupe-eta.vercel.app)
+
+---
+
+## BloodRite Studio
+
+- **[BloodRite Studio](https://bloodrite.pages.dev)** — Founder & Creative Director. Custom, zero-bloat landing pages and mini-sites at flat INR pricing (₹1,500–₹4,000), delivered in 1–6 days with zero monthly studio fees and 100% client ownership.
+- **Work Samples:** [KRONOS IX (Esports Org)](https://bloodrite.pages.dev/demos/esports-clan/) · [Kavya Edits (Video Editor)](https://bloodrite.pages.dev/demos/creator-portfolio/)
+- **Studio Email:** [bloodritestudios@gmail.com](mailto:bloodritestudios@gmail.com)
 
 ---
 
@@ -20,13 +29,14 @@ Live sites: [braveos.pages.dev](https://braveos.pages.dev/) · [doomsdaywatch.lo
 
 ## Stack
 
-`Python` · `TypeScript` · `React` · `Astro` · `WXT` · `Zustand` · `Zod` · `Vitest` · `FastAPI` · `Node.js` · `JavaScript` · `Tailwind CSS` · `CustomTkinter` · `YOLOv8` · `SQLite` · `FFmpeg`
+`HTML/CSS` · `JavaScript` · `TypeScript` · `React` · `Astro` · `Tailwind CSS` · `Python` · `FastAPI` · `Node.js` · `WXT` · `Zustand` · `Zod` · `Vitest` · `CustomTkinter` · `YOLOv8` · `SQLite` · `FFmpeg`
 
 ---
 
 ## Contact & Support
 
-- Email: [easypeasy211211@gmail.com](mailto:easypeasy211211@gmail.com)
+- Studio / Project Briefs: [bloodritestudios@gmail.com](mailto:bloodritestudios@gmail.com) · [bloodrite.pages.dev](https://bloodrite.pages.dev)
+- Personal Email: [easypeasy211211@gmail.com](mailto:easypeasy211211@gmail.com)
 - Discord: `Sarthakforsure`
 - Instagram: [@sarthakiguess_](https://instagram.com/sarthakiguess_)
 - Buy Me a Chai: [buymeachai.ezee.li/Sarthakbroke](https://buymeachai.ezee.li/Sarthakbroke)
