@@ -2,6 +2,7 @@
 
 Independent developer & **Founder of [BloodRite Studio](https://bloodrite.pages.dev)** — building custom, zero-bloat websites for esports organizations, creators, video editors, and lean digital brands, alongside desktop tools, full-stack web apps, browser extensions, and AI agents.
 
+**Portfolio:** [sarthaktiwari.pages.dev](https://sarthaktiwari.pages.dev)  
 **BloodRite Studio:** [bloodrite.pages.dev](https://bloodrite.pages.dev) · [Founder](https://bloodrite.pages.dev/founder) · [Esports Demo](https://bloodrite.pages.dev/demos/esports-clan/) · [Video Editor Demo](https://bloodrite.pages.dev/demos/creator-portfolio/)  
 **Other live sites:** [braveos.pages.dev](https://braveos.pages.dev/) · [doomsdaywatch.lol](https://doomsdaywatch.lol/) · [research-agent-taupe-eta.vercel.app](https://research-agent-taupe-eta.vercel.app)
 
@@ -35,6 +36,7 @@ Independent developer & **Founder of [BloodRite Studio](https://bloodrite.pages.
 
 ## Contact & Support
 
+- Personal Portfolio: [sarthaktiwari.pages.dev](https://sarthaktiwari.pages.dev)
 - Studio / Project Briefs: [bloodritestudios@gmail.com](mailto:bloodritestudios@gmail.com) · [bloodrite.pages.dev](https://bloodrite.pages.dev)
 - Personal Email: [easypeasy211211@gmail.com](mailto:easypeasy211211@gmail.com)
 - Discord: `Sarthakforsure`
